@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAK &amp; TAK — Fashion Brand Identity | Eva Lemko</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F8F7F3;--ink:#111;--pink:#E83E9C;--lime:#C6E23F;--line:#111;--grey:#6b6963;--pad:40px;--display:'Anton',Impact,'Arial Narrow',sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img,video{display:block;width:100%;height:auto}
+.wrap{max-width:1440px;margin:0 auto;padding:0 var(--pad)}
+hr{border:0;border-top:1px solid var(--line);margin:0}
+.label{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:500}
+/* header */
+.top{display:flex;justify-content:space-between;align-items:center;padding:30px 0 26px}
+.logo{font-family:var(--display);font-size:26px;letter-spacing:.02em;text-transform:uppercase}
+.back{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;transition:color .2s}
+.back:hover{color:var(--pink)}
+/* title */
+.head{padding:40px 0 48px}
+.kicker{margin:0 0 18px}
+h1{font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:.9;margin:0;font-size:clamp(120px,24vw,360px);letter-spacing:-.005em}
+h1 .pk{color:var(--pink)}h1.tt{font-size:clamp(84px,17vw,260px)}
+.sub{margin:28px 0 0;font-size:clamp(18px,1.8vw,26px);line-height:1.3;font-weight:500;letter-spacing:-.01em;max-width:760px}
+.meta{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px;border-top:1px solid var(--line);padding-top:20px}
+.meta div{display:flex;flex-direction:column;gap:6px}
+.meta small{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey)}
+.meta span{font-size:15px;font-weight:500}
+/* media */
+.hero-video{background:#fff;border:1px solid #e5e3dc}
+.hero-video video{aspect-ratio:16/9;object-fit:cover}
+.row{display:grid;grid-template-columns:220px 1fr;gap:40px;padding:72px 0}
+.row .copy{max-width:760px}
+.row .copy p{margin:0 0 16px;font-size:clamp(17px,1.5vw,20px);line-height:1.55}
+.row .copy p:last-child{margin-bottom:0}
+.row .copy .lead{font-size:clamp(22px,2.2vw,32px);line-height:1.25;font-weight:500;letter-spacing:-.015em;margin-bottom:24px}
+.stack{display:grid;gap:20px;padding-bottom:72px}
+.stack.two{grid-template-columns:1fr 1fr}
+.shot{margin:0;background:#fff;border:1px solid #e5e3dc;overflow:hidden}
+.shot.dark{background:#000;border-color:#000}
+.cap{margin:10px 0 0;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--grey)}
+.pages{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:20px;align-items:start}
+.pages .pg-home{grid-row:1/3;grid-column:1}.pages .pg-cat{grid-column:2;grid-row:1}.pages .pg-prod{grid-column:2;grid-row:2}
+.row .copy p.note{font-size:13px;letter-spacing:.04em;color:var(--grey);margin-top:8px}
+/* cta */
+.cta{padding:72px 0 56px}
+.cta h2{font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:.92;margin:0 0 32px;font-size:clamp(64px,11vw,160px)}
+.cta-row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:17px 26px;background:var(--lime);color:var(--ink);font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;transition:background .2s,color .2s}
+.btn:hover{background:var(--pink);color:#fff}
+.btn.ghost{background:transparent;border:1px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px 0;font-size:12px}
+footer b{font-weight:600;letter-spacing:.06em}
+@media (max-width:900px){
+  :root{--pad:20px}
+  .row{grid-template-columns:1fr;gap:16px;padding:48px 0}
+  .stack{padding-bottom:48px}
+  .stack.two{grid-template-columns:1fr}
+  .pages{grid-template-columns:1fr}.pages .pg-home,.pages .pg-cat,.pages .pg-prod{grid-column:1;grid-row:auto}
+  .meta{grid-template-columns:1fr 1fr}
+  .logo{font-size:22px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.logo{white-space:nowrap}.nav a{white-space:nowrap}.nav{gap:clamp(18px,2.4vw,40px)!important;font-size:clamp(13px,1.3vw,20px)!important}.lang{margin-left:auto;margin-right:40px;display:flex;align-items:center;gap:6px;font-size:13px;letter-spacing:.08em}.lang button{background:none;border:0;font:inherit;letter-spacing:inherit;color:#8a877f;cursor:pointer;padding:12px 2px;min-height:44px}.lang button[aria-pressed="true"]{color:var(--ink);font-weight:600}.lang button:hover{color:var(--pink)}@media (max-width:900px){.lang{margin-right:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="index.html" aria-label="EVA LEMKO, home">EVA LEMKO®</a>
+    <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><span>/</span><button type="button" data-l="es" aria-pressed="false">ES</button></div>
+    <a class="back" href="index.html">← All projects</a>
+  </header>
+  <hr>
+  <main>
+  <section class="head">
+    <p class="label kicker">Selected project · 01</p>
+    <h1 class="tt">Tak <span class="pk">&amp;</span> Tak</h1>
+    <p class="sub">Fashion brand identity for a contemporary fashion shop: bold, playful and expressive.</p>
+    <div class="meta">
+      <div><small>Services</small><span>Logo design<br>Visual identity<br>Colour palette<br>Branded applications<br>Social media visuals</span></div>
+      <div><small>Idea</small><span>Bold typography, vibrant colours and distinctive graphic elements for a playful, feminine and recognisable personality</span></div>
+      <div><small>Industry</small><span>Fashion &amp; Retail</span></div>
+    </div>
+  </section>
+  <figure class="shot dark hero-video" style="margin:0 0 72px"><video src="taktak-hero.mp4" poster="taktak-hero-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="TAK TAK logo animation with model"></video></figure>
+  <hr>
+
+  <section class="row" id="logo">
+    <div class="label">01 — Logo</div>
+    <div class="copy">
+      <p class="lead">Soft, rounded letters with one special “A”.</p>
+      <p>The logotype is built from heavy rounded letters. The letter “A” becomes a separate sign, a soft three-lobed shape with an oval opening, that works on its own on labels, tags and social media. The name appears in two forms: TAK TAK, stacked, and TAK &amp; TAK with “fashion shop”.</p>
+    </div>
+  </section>
+  <div class="stack">
+    <figure class="shot " style="margin:0"><img src="taktak-02.jpg" alt="TAK &amp; TAK logo versions and the A sign" loading="lazy"></figure>
+    <figure class="shot" style="margin:0"><video src="taktak-logo.mp4" poster="taktak-logo-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="TAK TAK logo animation"></video></figure>
+    <p class="cap" style="margin:-8px 0 0">Logo animation</p>
+    <figure class="shot" style="margin:0"><video src="taktak-mark.mp4" poster="taktak-mark-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="How the A sign was built"></video></figure>
+    <p class="cap" style="margin:-8px 0 0">How the sign was built</p>
+  </div>
+  <hr>
+
+  <section class="row" id="colour">
+    <div class="label">02 — Colour</div>
+    <div class="copy">
+      <p>Hot pink, acid lime, charcoal and white: energy, confidence and modern style.</p>
+    </div>
+  </section>
+  <div class="stack">
+    <figure class="shot " style="margin:0"><img src="taktak-04.jpg" alt="Colour palette: hot pink F5008A, acid lime A8D629, charcoal 202020, white FFFFFF" loading="lazy"></figure>
+  </div>
+  <hr>
+
+  <section class="row" id="use">
+    <div class="label">03 — Brand in use</div>
+    <div class="copy">
+      <p>The sign and the logotype carry the brand through clothing, labels, tags, bags and packaging.</p>
+    </div>
+  </section>
+  <div class="stack">
+    <figure class="shot " style="margin:0"><img src="taktak-03.jpg" alt="Pink tote bag with the A sign and a model in a black sweatshirt" loading="lazy"></figure>
+    <figure class="shot " style="margin:0"><img src="taktak-10.jpg" alt="Model in a black bucket hat with TAK &amp; TAK straps" loading="lazy"></figure>
+    <figure class="shot " style="margin:0"><img src="taktak-06.jpg" alt="Hang tags: TAK TAK and TAK &amp; TAK streetwear collection" loading="lazy"></figure>
+    <figure class="shot " style="margin:0"><img src="taktak-05.jpg" alt="Puffer bag with a pink A label and the card with a moving A sign" loading="lazy"></figure>
+    <figure class="shot " style="margin:0"><img src="taktak-07.jpg" alt="Fur coat label and socks with the TAK TAK logo" loading="lazy"></figure>
+    <figure class="shot " style="margin:0"><img src="taktak-09.jpg" alt="Lime denim label with the TAK TAK logo" loading="lazy"></figure>
+    <figure class="shot dark" style="margin:0"><img src="taktak-01.jpg" alt="Pink box with branded tissue paper, accessories collection" loading="lazy"></figure>
+  </div>
+  <hr>
+
+  <section class="row" id="social">
+    <div class="label">04 — Social media</div>
+    <div class="copy">
+      <p>Story templates where the sign works as an avatar: pink or lime, always instantly recognisable.</p>
+    </div>
+  </section>
+  <div class="stack">
+    <figure class="shot " style="margin:0"><img src="taktak-11.jpg" alt="Instagram story visuals: street marking, model with lime earring, pink bag" loading="lazy"></figure>
+    <figure class="shot " style="margin:0"><img src="taktak-08.jpg" alt="Instagram story visuals with the A sign" loading="lazy"></figure>
+  </div>
+  <hr>
+
+  <section class="cta">
+    <h2>Have a project<br>in mind?</h2>
+    <div class="cta-row">
+      <a class="btn" href="mailto:eva.lemko.design@gmail.com">Contact me ↗</a>
+      <a class="btn ghost" href="index.html">← All projects</a>
+    </div>
+  </section>
+  </main>
+  <hr>
+  <footer><b>EVA LEMKO®</b><span>Brand &amp; Visual Designer</span><span>Based in Spain / Working worldwide</span></footer>
+</div>
+<script>
+(function(){
+var ES={"← All projects": "← Todos los proyectos", "Selected project · 01": "Proyecto destacado · 01", "Selected project · 04": "Proyecto destacado · 04", "Fashion brand identity for a contemporary fashion shop: bold, playful and expressive.": "Identidad de marca para una tienda de moda contemporánea: atrevida, divertida y expresiva.", "Services": "Servicios", "Logo design": "Diseño de logo", "Visual identity": "Identidad visual", "Colour palette": "Paleta de colores", "Branded applications": "Aplicaciones de marca", "Social media visuals": "Gráficos para redes sociales", "Idea": "Idea", "Bold typography, vibrant colours and distinctive graphic elements for a playful, feminine and recognisable personality": "Tipografía potente, colores vivos y elementos gráficos propios para una personalidad divertida, femenina y reconocible", "Industry": "Sector", "Fashion & Retail": "Moda y retail", "01 — Logo": "01 — Logo", "Soft, rounded letters with one special “A”.": "Letras suaves y redondeadas con una «A» especial.", "The logotype is built from heavy rounded letters. The letter “A” becomes a separate sign, a soft three-lobed shape with an oval opening, that works on its own on labels, tags and social media. The name appears in two forms: TAK TAK, stacked, and TAK & TAK with “fashion shop”.": "El logotipo se construye con letras gruesas y redondeadas. La letra «A» se convierte en un signo propio, una forma suave de tres lóbulos con una abertura ovalada, que funciona sola en etiquetas, colgantes y redes sociales. El nombre aparece en dos versiones: TAK TAK, apilado, y TAK & TAK con «fashion shop».", "Logo animation": "Animación del logo", "How the sign was built": "Cómo se construyó el signo", "02 — Colour": "02 — Color", "Hot pink, acid lime, charcoal and white: energy, confidence and modern style.": "Rosa intenso, lima ácida, carbón y blanco: energía, seguridad y estilo actual.", "03 — Brand in use": "03 — La marca en uso", "The sign and the logotype carry the brand through clothing, labels, tags, bags and packaging.": "El signo y el logotipo llevan la marca a la ropa, etiquetas, colgantes, bolsas y packaging.", "04 — Social media": "04 — Redes sociales", "Story templates where the sign works as an avatar: pink or lime, always instantly recognisable.": "Plantillas de stories donde el signo funciona como avatar: rosa o lima, siempre reconocible al instante.", "Have a project": "¿Tienes un proyecto", "in mind?": "en mente?", "Contact me ↗": "Escríbeme ↗", "Brand & Visual Designer": "Diseñadora de marca y visual", "Based in Spain / Working worldwide": "Desde España / Trabajo en todo el mundo", "Brand identity and e-commerce website design for a fashion brand selling Korean clothing.": "Identidad de marca y diseño de tienda online para una marca de moda que vende ropa coreana.", "Brand identity": "Identidad de marca", "Packaging & print": "Packaging e impresión", "E-commerce website design": "Diseño de tienda online", "The Korean word 달 (“moon”) redrawn as the Latin letters L-U-N-A": "La palabra coreana 달 («luna») redibujada con las letras latinas L-U-N-A", "Sector": "Sector", "Fashion e-commerce · concept project": "E-commerce de moda · proyecto conceptual", "01 — Idea": "01 — Idea", "One mark, two alphabets.": "Un signo, dos alfabetos.", "LUNA means “moon”. In Korean the moon is 달 (dal). The strokes of the Korean word are rebuilt into the Latin letters L, U, N and A and stacked into a compact square mark that carries the brand’s Korean origin into an international name.": "LUNA significa «luna». En coreano, la luna es 달 (dal). Los trazos de la palabra coreana se reconstruyen como las letras latinas L, U, N y A, apiladas en un signo cuadrado y compacto que lleva el origen coreano de la marca a un nombre internacional.", "How the logo was built": "Cómo se construyó el logo", "Mood references": "Referencias de estilo", "02 — Logo": "02 — Logo", "From early explorations to the final stacked mark. It works in black on white and in white on black, as a full logo or on its own as a small sign on labels and tags.": "De las primeras pruebas al signo apilado final. Funciona en negro sobre blanco y en blanco sobre negro, como logo completo o como pequeño signo en etiquetas y colgantes.", "The identity is applied across photography, advertising, packaging, print and the garments themselves: simple black and white, one strong mark, the line “Made in Korea”.": "La identidad se aplica en fotografía, publicidad, packaging, impresión y en las propias prendas: blanco y negro sencillo, un signo potente y la frase «Made in Korea».", "04 — Packaging & details": "04 — Packaging y detalles", "Boxes, a frosted garment bag, woven neck labels, a cord lock and an embossed mark: the logo carries the brand into every detail the customer touches.": "Cajas, una bolsa translúcida para prendas, etiquetas tejidas, un tope de cordón y un logo en relieve: la marca llega a cada detalle que toca el cliente.", "05 — E-commerce website": "05 — Tienda online", "A clean fashion storefront in black and white: a full-width portrait next to the logo, a short promise (“Korean everyday style, made for you”), one clear button, shopping by category, and a product page with size choice and “Add to Bag”.": "Una tienda de moda limpia en blanco y negro: un retrato a todo ancho junto al logo, una promesa breve («Korean everyday style, made for you»), un botón claro, compra por categorías y una página de producto con selección de talla y «Add to Bag».", "Website concept · AI-generated imagery · not a delivered project.": "Concepto de web · imágenes generadas con IA · proyecto no entregado.", "Website animation": "Animación de la web", "Home · Catalog · Product": "Inicio · Catálogo · Producto", "Client": "Cliente", "Wellness & beauty": "Bienestar y belleza", "Scope": "Alcance", "Logo, identity, brand book": "Logo, identidad, manual de marca", "Deliverables": "Entregables", "3 concepts · final identity": "3 propuestas · identidad final", "Year": "Año", "The task": "El encargo", "Luma Balance Studio is a wellness space that brings together face and body care, massage and modern cosmetology — with plans to grow into pilates and group classes.": "Luma Balance Studio es un espacio de bienestar que reúne cuidado facial y corporal, masajes y cosmetología moderna, con planes de crecer hacia pilates y clases en grupo.", "The brand needed to feel calm, elegant and quietly premium: built on trust and natural beauty, while avoiding the literal clichés of spa design.": "La marca tenía que transmitir calma, elegancia y un lujo discreto: basada en la confianza y la belleza natural, evitando los clichés típicos del diseño de spa.", "Audience": "Público", "Women 35–55 who value quality, safety and a professional, aesthetic approach to self-care.": "Mujeres de 35 a 55 años que valoran la calidad, la seguridad y un enfoque profesional y estético del autocuidado.", "Positioning": "Posicionamiento", "A classic approach to beauty and wellness, combined with modern technology.": "Un enfoque clásico de la belleza y el bienestar, combinado con tecnología moderna.", "Main idea": "Idea principal", "A place where beauty, body and inner state come together as a feeling of balance.": "Un lugar donde belleza, cuerpo y estado interior se unen en una sensación de equilibrio.", "Three directions": "Tres caminos", "Before landing on the final identity, I explored three visual concepts:": "Antes de llegar a la identidad final, exploré tres conceptos visuales:", "Nature": "Naturaleza", "(natural, soft, organic),": "(natural, suave, orgánico),", "Water": "Agua", "(lightness, freshness, flow) and": "(ligereza, frescura, fluidez) y", "Light": "Luz", "(warmth, energy, glow). The first one, closest to the brand's calm character, became the final identity.": "(calidez, energía, brillo). El primero, el más cercano al carácter sereno de la marca, se convirtió en la identidad final.", "01 — Nature · chosen": "01 — Naturaleza · elegido", "02 — Water": "02 — Agua", "03 — Light": "03 — Luz", "The logo": "El logo", "The name Luma evokes light and the natural glow of healthy skin. The wordmark is built on a soft, flowing stroke: the “L” stretches into a gentle line that underlines the whole name, like a calm breath.": "El nombre Luma evoca la luz y el brillo natural de una piel sana. El logotipo se basa en un trazo suave y fluido: la «L» se alarga en una línea delicada que subraya todo el nombre, como una respiración tranquila.", "Colour, type & pattern": "Color, tipografía y patrón", "An earthy palette of olive, sage, sand and warm cream. A geometric sans for clarity, paired with an elegant display face. The pattern grows from the logo's “L” — repeated into a soft, botanical ornament.": "Una paleta terrosa de oliva, salvia, arena y crema cálida. Una sans geométrica para la claridad, combinada con una tipografía display elegante. El patrón nace de la «L» del logo, repetida en un ornamento botánico y suave.", "In the space": "En el espacio", "The identity applied across the studio: reception signage, stationery, business cards and merchandise.": "La identidad aplicada en todo el estudio: señalética de recepción, papelería, tarjetas de visita y merchandising.", "Need a brand": "¿Necesitas una marca", "like this?": "como esta?", "Let’s work together ↗": "Trabajemos juntos ↗", "Outdoor clothing & footwear": "Ropa y calzado outdoor", "Branding & brand guidelines": "Branding y manual de marca", "Brand book · catalog · packaging · merch": "Manual de marca · catálogo · packaging · merchandising", "Font": "Tipografía", "APEX makes clothing and footwear for adventure — gear that keeps you comfortable in any corner of the world.": "APEX fabrica ropa y calzado para la aventura: equipamiento para estar cómodo en cualquier rincón del mundo.", "The identity had to feel energetic, bold and confident: a brand that invites you to discover new horizons. Its line says it all:": "La identidad tenía que transmitir energía, fuerza y seguridad: una marca que invita a descubrir nuevos horizontes. Su lema lo dice todo:", "made for adventure.": "hecha para la aventura.", "From logo to system": "Del logo al sistema", "The client came with an existing logo. My task was to build the whole brand around it: colour versions of the mark, rules of use, a safe zone — and a graphic language of its own.": "El cliente ya tenía logo. Mi tarea fue construir toda la marca a su alrededor: versiones de color, normas de uso, zona de respeto y un lenguaje gráfico propio.", "The key element is the chevron: bold nested lines that point forward, like a route to the next summit. It turns a single logo into a flexible system.": "El elemento clave es el chevrón: líneas gruesas anidadas que apuntan hacia delante, como una ruta hacia la próxima cima. Convierte un solo logo en un sistema flexible.", "Colour & type": "Color y tipografía", "Signal orange, deep teal and black — colours of outdoor equipment, visible on a trail and confident in a store. Gilroy carries the voice: bold weights for headlines, light ones for text.": "Naranja señal, verde azulado profundo y negro: los colores del equipamiento outdoor, visibles en la montaña y seguros en la tienda. Gilroy da la voz: pesos gruesos para titulares y ligeros para el texto.", "Brand in use": "La marca en uso", "Stationery, apparel and merchandise: the chevron works just as well on a T-shirt, a notebook or a mug, so the brand stays recognisable everywhere.": "Papelería, ropa y merchandising: el chevrón funciona igual de bien en una camiseta, una libreta o una taza, así que la marca es reconocible en todas partes.", "Catalog": "Catálogo", "A seasonal catalog for the Autumn–Winter collection, split into three lines —": "Un catálogo de temporada para la colección otoño-invierno, dividido en tres líneas:", ". Product pages follow a strict grid with specs, colours and sizes, so buyers can find everything at a glance.": ". Las páginas de producto siguen una retícula estricta con características, colores y tallas, para encontrarlo todo de un vistazo.", "Packaging": "Packaging", "A full packaging range, from mock-ups to print-ready dielines with sizes: boxes for thermal underwear and shoes, a kraft shipping box, bags, labels and tags. The chevron and the colour-coded panels make every product line easy to recognise on a shelf.": "Una línea completa de packaging, desde mockups hasta troqueles listos para imprimir con medidas: cajas para ropa térmica y calzado, una caja kraft de envío, bolsas, etiquetas y colgantes. El chevrón y los paneles de color hacen que cada línea se reconozca fácilmente en la tienda."}, TITLE_ES="TAK & TAK — Identidad de marca de moda | Eva Lemko";
+var nodes=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),n;
+while(n=w.nextNode()){var k=n.nodeValue.trim();if(k&&ES[k]){nodes.push([n,n.nodeValue,n.nodeValue.replace(k,ES[k])])}}
+var t0=document.title,btns=document.querySelectorAll('.lang button');
+function set(l){nodes.forEach(function(x){x[0].nodeValue=l==='es'?x[2]:x[1]});document.documentElement.lang=l;if(TITLE_ES)document.title=l==='es'?TITLE_ES:t0;
+btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l)});try{localStorage.setItem('lang',l)}catch(e){}
+window.dispatchEvent(new Event('resize'))}
+btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.l)})});
+var l=null;try{l=localStorage.getItem('lang')}catch(e){}
+if(!l&&/^es/i.test(navigator.language||''))l='es';
+if(l==='es')set('es');
+})();
+</script>
+</body>
+</html>
